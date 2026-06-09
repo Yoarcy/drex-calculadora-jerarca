@@ -4,6 +4,10 @@ Calculadora web premium hecha en **TypeScript puro**, sin frameworks pesados.
 
 Proyecto de portafolio para mostrar una app pequeña pero bien terminada: UI moderna, motor matemático propio, historial, memoria y soporte de teclado.
 
+## Demo pública
+
+https://yoarcy.github.io/drex-calculadora-jerarca/
+
 ## Funciones
 
 - Operaciones básicas: suma, resta, multiplicación, división, potencia y módulo.
