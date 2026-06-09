@@ -1,0 +1,14 @@
+{
+  "name": "drex-calculadora-jerarca",
+  "version": "1.0.0",
+  "description": "Calculadora web premium en TypeScript con modo científico, historial, memoria y teclado.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node dist/test.js",
+    "start": "python3 -m http.server 4173"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

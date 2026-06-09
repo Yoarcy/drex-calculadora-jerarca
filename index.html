@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Calculadora jerarca hecha en TypeScript: científica, historial, memoria y teclado." />
+    <title>DREX Calculadora Jerarca</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">DREX FACTORY</p>
+          <h1>Calculadora Jerarca</h1>
+          <p class="subtitle">TypeScript puro, científica, con historial, memoria y teclado. Sin frameworks pesados.</p>
+        </div>
+        <button id="themeToggle" class="icon-button" type="button" aria-label="Cambiar tema">☀️</button>
+      </section>
+
+      <section class="calculator" aria-label="Calculadora">
+        <div class="display-card">
+          <textarea id="expression" spellcheck="false" inputmode="decimal" placeholder="Ej: sqrt(144) + sin(30)^2"></textarea>
+          <div class="result-row">
+            <span id="status" data-type="neutral">Lista para calcular.</span>
+            <output id="result">0</output>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <button id="angleMode" type="button" class="pill">DEG</button>
+          <span class="memory">Memoria: <strong id="memoryValue">0</strong></span>
+          <button data-action="copy" type="button" class="pill">Copiar</button>
+        </div>
+
+        <div class="keypad">
+          <button data-action="mc" class="soft">MC</button>
+          <button data-action="mr" class="soft">MR</button>
+          <button data-action="mplus" class="soft">M+</button>
+          <button data-action="mminus" class="soft">M-</button>
+          <button data-action="backspace" class="danger">⌫</button>
+          <button data-action="clear" class="danger">AC</button>
+
+          <button data-insert="sin(" class="scientific">sin</button>
+          <button data-insert="cos(" class="scientific">cos</button>
+          <button data-insert="tan(" class="scientific">tan</button>
+          <button data-insert="sqrt(" class="scientific">√</button>
+          <button data-insert="ln(" class="scientific">ln</button>
+          <button data-insert="log(" class="scientific">log</button>
+
+          <button data-insert="asin(" class="scientific">asin</button>
+          <button data-insert="acos(" class="scientific">acos</button>
+          <button data-insert="atan(" class="scientific">atan</button>
+          <button data-insert="abs(" class="scientific">abs</button>
+          <button data-insert="floor(" class="scientific">floor</button>
+          <button data-insert="ceil(" class="scientific">ceil</button>
+
+          <button data-insert="7">7</button>
+          <button data-insert="8">8</button>
+          <button data-insert="9">9</button>
+          <button data-insert="/" class="operator">÷</button>
+          <button data-insert="%" class="operator">%</button>
+          <button data-insert="^" class="operator">xʸ</button>
+
+          <button data-insert="4">4</button>
+          <button data-insert="5">5</button>
+          <button data-insert="6">6</button>
+          <button data-insert="*" class="operator">×</button>
+          <button data-insert="(" class="operator">(</button>
+          <button data-insert=")" class="operator">)</button>
+
+          <button data-insert="1">1</button>
+          <button data-insert="2">2</button>
+          <button data-insert="3">3</button>
+          <button data-insert="-" class="operator">−</button>
+          <button data-insert="pi" class="constant">π</button>
+          <button data-insert="e" class="constant">e</button>
+
+          <button data-insert="0" class="zero">0</button>
+          <button data-insert=".">.</button>
+          <button data-insert="+" class="operator">+</button>
+          <button data-action="calculate" class="equals">=</button>
+        </div>
+      </section>
+
+      <aside class="side-panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Historial</p>
+            <h2>Últimos cálculos</h2>
+          </div>
+          <button data-action="clear-history" type="button" class="pill danger-text">Limpiar</button>
+        </div>
+        <div id="history" class="history"></div>
+
+        <div class="tips">
+          <h3>Atajos</h3>
+          <ul>
+            <li><strong>Enter</strong>: calcular</li>
+            <li><strong>Esc</strong>: limpiar</li>
+            <li><strong>Backspace</strong>: borrar</li>
+            <li><strong>Ctrl/⌘ + Enter</strong>: calcular desde el editor</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <script type="module" src="dist/main.js"></script>
+  </body>
+</html>
